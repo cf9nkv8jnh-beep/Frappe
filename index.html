@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Frappe – dactylo</title>
 <meta name="claude:search" content="Frappe is a minimalist French typing trainer: type timed or word-count tests, see speed (words per minute) and accuracy, and practise on your own pasted or written texts. Dark or light minimal page with a large monospace line of text, a blinking caret and a Swiss QWERTZ keyboard that lights the next key by finger colour. Similar to typing-test sites and touch-typing tutors.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/figtree-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/jetbrains-mono-latin-600-normal.woff2) format('woff2')}
 /* VOICE: calm, focused, a practice room with no noise.
    IDEA: a typewriter's sheet: one line of text, the ribbon caret.
    PICTURE: the text block itself, large, then the keyboard lit by finger.
@@ -137,7 +140,7 @@ footer{color:var(--dim);font-size:13px;padding:0 0 40px}
     <div><ul id="tlist"></ul></div>
   </div>
 </section>
-<footer>Vitesse = caractères des mots justes ÷ 5, par minute. Précision = touches justes ÷ touches tapées.</footer>
+<footer>Tes textes et tes scores restent dans ce navigateur : rien n'est envoyé sur internet.<br>Vitesse = caractères des mots justes ÷ 5, par minute. Précision = touches justes ÷ touches tapées.</footer>
 </div>
 
 <script>
